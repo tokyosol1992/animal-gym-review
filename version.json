@@ -1,5 +1,5 @@
 {
-  "sourceCommit": "b60edfdbe4ab69749abbfd1b57c8303c7bd61be2",
+  "sourceCommit": "aff2a91dca31c0169b00208f36e659594a6ec60a",
   "sourceDirty": false,
   "retainedPublicCommit": "b8f9f53bd3cc9e94fddfc5baffeb8310c254c710",
   "versions": [
@@ -156,9 +156,10 @@
   ],
   "appPreview": {
     "baseUrl": "/animal-gym-review/app-preview",
-    "files": 36,
-    "bytes": 118244700,
-    "indexSha256": "5e57383fcfb4c972f4cf90c9568ff14f5201d3d1b9fa7c1b0a9d454656b7000a",
-    "sourceCommit": "앱 운동 14종 · 플랜·캘린더·경험치·방 꾸미기 · 기구·덤벨·매트 시안"
+    "files": 88,
+    "bytes": 263267722,
+    "indexSha256": "53c1dcf750ac6613c9810cfe2e01fe8c85fcbc995976d14d1cae50f9a48e2986",
+    "sourceCommit": "aff2a91dca31c0169b00208f36e659594a6ec60a",
+    "retainedFiles": 15
   }
 }
