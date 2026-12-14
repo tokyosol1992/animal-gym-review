@@ -1,8 +1,14 @@
 {
-  "sourceCommit": "a056019b9a8382f760a3d8e5d36913ab30c312f0",
+  "sourceCommit": "bd7415635c979dfadf27f21ad6cd5076e1770c15",
   "sourceDirty": false,
   "retainedPublicCommit": "b8f9f53bd3cc9e94fddfc5baffeb8310c254c710",
   "versions": [
+    {
+      "character": "diochi",
+      "version": "v08-walk-v02",
+      "sourceCommit": "6e3a80d",
+      "modelSha256": "84704037b88d287dc3b09bbfa04c5109eb1563106399310b7e0766904845e44e"
+    },
     {
       "character": "diochi",
       "version": "v08-motion-review",
@@ -159,7 +165,7 @@
     "files": 98,
     "bytes": 269337319,
     "indexSha256": "4d60e0e6a0405876c449736ad8bc9f00fdde24a02490a79fc21c8631d1eee08b",
-    "sourceCommit": "a056019b9a8382f760a3d8e5d36913ab30c312f0",
+    "sourceCommit": "bd7415635c979dfadf27f21ad6cd5076e1770c15",
     "retainedFiles": 18
   }
 }
